@@ -59,7 +59,7 @@ President → MISC (0.85)
 ```
 ner-tkinter-gui/
 │
-├── ner_gui.py       # Main application script
+├── NER_prompt.py       # Main application script
 └── README.md        # Project documentation
 ```
 
